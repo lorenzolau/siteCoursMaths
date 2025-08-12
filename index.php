@@ -1,0 +1,1 @@
+<?php echo 'Page vitrine avec logo fixe et SMTP intégré'; ?>

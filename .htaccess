@@ -1,0 +1,6 @@
+<FilesMatch "^\.(config|config_created)\.php$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^\.config_created$">
+  Require all denied
+</FilesMatch>
